@@ -60,7 +60,7 @@ ion-content {
 }
 
 .table-responsive::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 
 table {
@@ -74,7 +74,8 @@ table {
 
 th,
 td {
-  padding: 16px 22px;
+  // padding: 16px 22px;
+  padding: 12px;
   border-bottom: 1px solid var(--ion-border-color);
   text-align: left;
   font-size: 1rem;

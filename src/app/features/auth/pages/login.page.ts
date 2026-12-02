@@ -13,13 +13,14 @@ import { TasksService } from "../../dashboard/services/tasks-service";
 import { Login } from "../models/login";
 import { loginResponseDTO } from "../models/loginDTO";
 import { AuthService } from "../services/auth-service";
+import { SignalFormComponent } from "@app/shared/components/signal-form/signal-form.component";
 
 @Component({
   selector: 'app-login',
   templateUrl: './login.page.html',
   styleUrls: ['./login.page.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, ReactiveFormsModule, CustomButtonComponent, CustomInputComponent, IonContent]
+  imports: [FormsModule, ReactiveFormsModule, CustomButtonComponent, CustomInputComponent, IonContent, SignalFormComponent]
 })
 export class LoginPage implements OnInit {
   private authService = inject(AuthService);

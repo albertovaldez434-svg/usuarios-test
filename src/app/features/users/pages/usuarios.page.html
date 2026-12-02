@@ -53,11 +53,11 @@
               <td data-label="Email">{{ usuario.email }}</td>
               <td data-label="Telefono">{{ usuario.telefono }}</td>
               <td>
-                <app-custom-button [expand]="'block'" [tipoBtn]="'primary'" [iconName]="'create-outline'"
+                <app-custom-button [shape]="'round'" [tipoBtn]="'primary'" [iconName]="'create-outline'"
                   [slot]="'icon-only'" [size]="'default'" (clicked)="editarUsuario(usuario.idUser)" />
-                <app-custom-button [expand]="'block'" [color]="'danger'" [iconName]="'trash-outline'"
+                <app-custom-button [shape]="'round'" [color]="'danger'" [iconName]="'trash-outline'"
                   [slot]="'icon-only'" [size]="'default'" (clicked)="ElimiarUsrEvent(usuario.idUser)" />
-                <app-custom-button [expand]="'block'" [tipoBtn]="'secondary'" [iconName]="'lock-closed-outline'"
+                <app-custom-button [shape]="'round'" [tipoBtn]="'secondary'" [iconName]="'lock-closed-outline'"
                   [slot]="'icon-only'" [size]="'default'" (clicked)="editarPsw()" />
               </td>
             </tr>

@@ -13,11 +13,12 @@ export class CustomButtonComponent implements OnInit {
   @Input() iconName: string = '';
   @Input() tipoBtn: 'primary' | 'secondary' = 'primary';
   @Input() type?: 'submit' = 'submit';
-  @Input() expand?: 'block' | 'full' = 'block';
+  @Input() expand?: 'block' | 'full' | undefined = undefined;
   @Input() slot: 'start' | 'end' | 'icon-only' = 'start';
   @Input() size: 'large' | 'default' | 'small' = 'default';
   @Input() disabled: boolean = false;
   @Input() color?: 'danger' | 'primary' | 'warning' | 'success' | undefined = undefined;
+  @Input() shape?: 'round' | undefined = undefined;
 
   @Output() clicked = new EventEmitter<void>();
 

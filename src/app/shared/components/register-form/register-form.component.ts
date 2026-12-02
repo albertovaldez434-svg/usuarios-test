@@ -37,11 +37,9 @@ export class RegisterFormComponent implements OnInit {
 
   ngOnInit() {
     // Component initialization
-    // // console.log(this.userData);
     if (this.userData) {
       this.isEditingData = true;
     }
-    // // console.log('editando perfil: ', this.isEditingData);
 
     this.registerForm = this.formBuilder.group({
       firstName: [this.userData?.nombre || '', [Validators.required, Validators.minLength(2)]],
@@ -51,8 +49,6 @@ export class RegisterFormComponent implements OnInit {
       confirmPassword: [this.userData?.password || '', [Validators.required]],
       mobileNumber: [this.userData?.telefono || '', [Validators.required, Validators.pattern(/^[\d\s\-\+\(\)]{10,}$/)]],
     });
-
-    //// console.log(this.Title);
   }
 
   get f() {

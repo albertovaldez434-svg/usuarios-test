@@ -20,7 +20,7 @@ import { CustomButtonComponent } from "@shared/components/custom-button/custom-b
   templateUrl: './usuarios.page.html',
   styleUrls: ['./usuarios.page.scss'],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  imports: [FormsModule, SearchPipe, CustomButtonComponent, IonHeader, IonToolbar, IonTitle, IonContent, 
+  imports: [FormsModule, SearchPipe, CustomButtonComponent, IonHeader, IonToolbar, IonTitle, IonContent,
     IonRefresher, IonRefresherContent, IonGrid, IonRippleEffect, IonButton, IonIcon, IonSearchbar]
 })
 export class UsuariosPage implements OnInit {
@@ -84,8 +84,7 @@ export class UsuariosPage implements OnInit {
   handleRefresh(event: RefresherCustomEvent) {
     setTimeout(() => {
       // Any calls to load data go here
-      this.obtenerUsuarios()
-      event.target.complete();
+      this.obtenerUsuarios();
     }, 2000);
   }
 
@@ -141,7 +140,6 @@ export class UsuariosPage implements OnInit {
     if (this.authService.loggedData$()?.idUser === 999) {
       this.usersService.clearUsers();
       this.usersService.obtenerUsuariosTest();
-      this.usersService.setUsers(this.usuarios());
       return;
     }
 
